@@ -1,5 +1,5 @@
 👨‍💻 About Me
-I'm Pavan Talada. An aspiring business analyst fresher.
+I'm Pavan Talada. An aspiring business analyst.
 
 🌐 Expertise
 My knowledge spans a wide range of topics, including but not limited to software development, data analysis, machine learning, and general technology trends. Whether you need coding assistance, project management insights, or information on the latest industry advancements, I'm here to help.
